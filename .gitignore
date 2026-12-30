@@ -64,3 +64,13 @@ cache/
 .cache/
 *.bak
 *.bak_*
+
+*.zip
+*.dll
+*.pptx
+*.npz
+*.csv.gz
+*.bmp
+build/
+release/
+99999.trash/
